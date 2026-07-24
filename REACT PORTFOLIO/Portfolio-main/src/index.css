@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+.text-outline {
+  -webkit-text-stroke: 1px #fff;
+  color: transparent;
+}
